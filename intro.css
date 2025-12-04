@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #fffaf3; /* soft cream */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.intro-container {
+    text-align: center;
+    animation: fadeIn 2s ease-in-out;
+}
+
+.intro-logo {
+    width: 500px;
+    opacity: 0;
+    animation: logoPop 1.5s ease forwards;
+}
+
+.welcome-text {
+    font-size: 32px;
+    margin-top: 2px;
+    font-weight: bold;
+    color: #7b1515;
+    opacity: 0;
+    animation: textFade 1.8s ease forwards;
+    animation-delay: 1s;
+}
+
+/* Logo animation */
+@keyframes logoPop {
+    0% { transform: scale(0.5); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+/* Text fade animation */
+@keyframes textFade {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Entire screen fade-out before redirect */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
